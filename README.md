@@ -1,16 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davila7/davila7/output/github-snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/davila7/davila7/output/github-snake.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davila7/davila7/output/github-jumper-dark.svg">
-  <img alt="Pixel character hopping across my contribution graph" src="https://raw.githubusercontent.com/davila7/davila7/output/github-jumper.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davila7/davila7/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man and ghosts on my contribution graph" src="https://raw.githubusercontent.com/davila7/davila7/output/pacman-contribution-graph.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.danielavila.me/api/contribution-animation?theme=dark">
+  <img alt="Animated contribution graph: a snake, a hopping pixel character or Pac-Man, picked at random on each load" src="https://www.danielavila.me/api/contribution-animation" width="100%">
 </picture>
 
 ### Hi there, I'm Daniel Ávila 👋
